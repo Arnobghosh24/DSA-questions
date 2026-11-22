@@ -1,14 +1,14 @@
 {
-  "totalSolved": 35,
-  "currentStreak": 4,
+  "totalSolved": 36,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-11-20",
+  "lastSyncDate": "2026-11-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 16,
     "medium": 12,
     "hard": 1,
-    "basic": 6
+    "basic": 7
   },
   "syncedProblems": {
     "LeetCode_Binary_Subarrays_With_Sum": true,
@@ -45,7 +45,8 @@
     "GeeksForGeeks_Repeating_Character": true,
     "GeeksForGeeks_Non_Repeating_Character": true,
     "GeeksForGeeks_Reverse_Words": true,
-    "GeeksForGeeks_Sum_Numbers_in_String": true
+    "GeeksForGeeks_Sum_Numbers_in_String": true,
+    "GeeksForGeeks_Remove_Common_and_Concat": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -60,9 +61,10 @@
     "2026-11-17": 7,
     "2026-11-18": 4,
     "2026-11-19": 1,
-    "2026-11-20": 1
+    "2026-11-20": 1,
+    "2026-11-22": 1
   },
   "todayProblems": [
-    "Sum Numbers in String"
+    "Remove Common and Concat"
   ]
 }
