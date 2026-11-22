@@ -1,11 +1,11 @@
 {
-  "totalSolved": 37,
+  "totalSolved": 38,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-11-22",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 17,
+    "easy": 18,
     "medium": 12,
     "hard": 1,
     "basic": 7
@@ -47,7 +47,8 @@
     "GeeksForGeeks_Reverse_Words": true,
     "GeeksForGeeks_Sum_Numbers_in_String": true,
     "GeeksForGeeks_Remove_Common_and_Concat": true,
-    "GeeksForGeeks_The_Modified_String": true
+    "GeeksForGeeks_The_Modified_String": true,
+    "GeeksForGeeks_Minimum_Indexed_Character": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -63,10 +64,11 @@
     "2026-11-18": 4,
     "2026-11-19": 1,
     "2026-11-20": 1,
-    "2026-11-22": 2
+    "2026-11-22": 3
   },
   "todayProblems": [
     "Remove Common and Concat",
-    "The Modified String"
+    "The Modified String",
+    "Minimum Indexed Character"
   ]
 }
