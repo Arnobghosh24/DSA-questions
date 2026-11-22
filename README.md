@@ -35,3 +35,4 @@
 | 33 | [Reverse Words](./GeeksForGeeks/Easy/Reverse%20Words) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-words-in-a-given-string5459/1) | Easy | 19 Nov 2026 | 07:04 pm |
 | 34 | [Sum Numbers in String](./GeeksForGeeks/Easy/Sum%20Numbers%20in%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-of-numbers-in-string-1587115621/1) | Easy | 20 Nov 2026 | 08:10 pm |
 | 35 | [Remove Common and Concat](./GeeksForGeeks/Basic/Remove%20Common%20and%20Concat) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-common-characters-and-concatenate-1587115621/1) | Basic | 22 Nov 2026 | 04:25 pm |
+| 36 | [The Modified String](./GeeksForGeeks/Easy/The%20Modified%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/the-modified-string-1587115621/1) | Easy | 22 Nov 2026 | 04:25 pm |
