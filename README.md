@@ -37,3 +37,4 @@
 | 35 | [Remove Common and Concat](./GeeksForGeeks/Basic/Remove%20Common%20and%20Concat) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-common-characters-and-concatenate-1587115621/1) | Basic | 22 Nov 2026 | 04:25 pm |
 | 36 | [The Modified String](./GeeksForGeeks/Easy/The%20Modified%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/the-modified-string-1587115621/1) | Easy | 22 Nov 2026 | 04:25 pm |
 | 37 | [Minimum Indexed Character](./GeeksForGeeks/Easy/Minimum%20Indexed%20Character) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-indexed-character-1587115620/1) | Easy | 22 Nov 2026 | 04:25 pm |
+| 38 | [Search Pattern](./GeeksForGeeks/Hard/Search%20Pattern) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-pattern0205/1) | Hard | 22 Nov 2026 | 11:43 pm |
