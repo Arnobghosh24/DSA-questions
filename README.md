@@ -42,3 +42,4 @@
 | 40 | [Print Linked List](./GeeksForGeeks/Basic/Print%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linkedlist-traversal/1) | Basic | 27 Nov 2026 | 12:23 am |
 | 41 | [Insert in a Singly Linked List](./GeeksForGeeks/Easy/Insert%20in%20a%20Singly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insertion-at-a-given-position-in-a-linked-list/1) | Easy | 27 Nov 2026 | 12:38 am |
 | 42 | [Deletion at End of Linked List](./GeeksForGeeks/Easy/Deletion%20at%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/deletion-at-the-end-of-a-linked-list/1) | Easy | 27 Nov 2026 | 12:42 am |
+| 43 | [Search in Linked List](./GeeksForGeeks/Basic/Search%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1) | Basic | 27 Nov 2026 | 12:44 am |
