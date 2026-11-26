@@ -39,3 +39,4 @@
 | 37 | [Minimum Indexed Character](./GeeksForGeeks/Easy/Minimum%20Indexed%20Character) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-indexed-character-1587115620/1) | Easy | 22 Nov 2026 | 04:25 pm |
 | 38 | [Search Pattern](./GeeksForGeeks/Hard/Search%20Pattern) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-pattern0205/1) | Hard | 22 Nov 2026 | 11:43 pm |
 | 39 | [Linked List Insertion At Beginning](./GeeksForGeeks/Easy/Linked%20List%20Insertion%20At%20Beginning) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-insertion-at-beginning/1) | Easy | 27 Nov 2026 | 12:23 am |
+| 40 | [Print Linked List](./GeeksForGeeks/Basic/Print%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linkedlist-traversal/1) | Basic | 27 Nov 2026 | 12:23 am |
