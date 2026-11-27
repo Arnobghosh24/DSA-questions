@@ -1,11 +1,11 @@
 {
-  "totalSolved": 44,
+  "totalSolved": 45,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-11-27",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 21,
+    "easy": 22,
     "medium": 12,
     "hard": 2,
     "basic": 9
@@ -54,7 +54,8 @@
     "GeeksForGeeks_Print_Linked_List": true,
     "GeeksForGeeks_Insert_in_a_Singly_Linked_List": true,
     "GeeksForGeeks_Deletion_at_End_of_Linked_List": true,
-    "GeeksForGeeks_Search_in_Linked_List": true
+    "GeeksForGeeks_Search_in_Linked_List": true,
+    "GeeksForGeeks_Reverse_a_Doubly_Linked_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -71,13 +72,14 @@
     "2026-11-19": 1,
     "2026-11-20": 1,
     "2026-11-22": 4,
-    "2026-11-27": 5
+    "2026-11-27": 6
   },
   "todayProblems": [
     "Linked List Insertion At Beginning",
     "Print Linked List",
     "Insert in a Singly Linked List",
     "Deletion at End of Linked List",
-    "Search in Linked List"
+    "Search in Linked List",
+    "Reverse a Doubly Linked List"
   ]
 }
