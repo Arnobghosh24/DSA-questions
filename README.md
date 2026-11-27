@@ -45,3 +45,4 @@
 | 43 | [Search in Linked List](./GeeksForGeeks/Basic/Search%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1) | Basic | 27 Nov 2026 | 12:44 am |
 | 44 | [Reverse a Doubly Linked List](./GeeksForGeeks/Easy/Reverse%20a%20Doubly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Easy | 27 Nov 2026 | 10:50 pm |
 | 45 | [Delete Head of Doubly Linked List](./GeeksForGeeks/Easy/Delete%20Head%20of%20Doubly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-head-of-doubly-linked-list/1) | Easy | 27 Nov 2026 | 10:58 pm |
+| 46 | [Circular Linked List Traversal](./GeeksForGeeks/Basic/Circular%20Linked%20List%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1) | Basic | 28 Nov 2026 | 02:07 am |
