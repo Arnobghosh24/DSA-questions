@@ -46,3 +46,4 @@
 | 44 | [Reverse a Doubly Linked List](./GeeksForGeeks/Easy/Reverse%20a%20Doubly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1) | Easy | 27 Nov 2026 | 10:50 pm |
 | 45 | [Delete Head of Doubly Linked List](./GeeksForGeeks/Easy/Delete%20Head%20of%20Doubly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-head-of-doubly-linked-list/1) | Easy | 27 Nov 2026 | 10:58 pm |
 | 46 | [Circular Linked List Traversal](./GeeksForGeeks/Basic/Circular%20Linked%20List%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1) | Basic | 28 Nov 2026 | 02:07 am |
+| 47 | [Insert at Beginning of Circular Linked List](./GeeksForGeeks/Medium/Insert%20at%20Beginning%20of%20Circular%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insertion-at-the-beginning-of-circular-linked-list/1) | Medium | 28 Nov 2026 | 02:10 am |
