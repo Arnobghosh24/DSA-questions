@@ -1,11 +1,11 @@
 {
-  "totalSolved": 54,
+  "totalSolved": 55,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-11-30",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 28,
+    "easy": 29,
     "medium": 14,
     "hard": 2,
     "basic": 10
@@ -64,7 +64,8 @@
     "GeeksForGeeks_Delete_Head_of_Linked_List": true,
     "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
     "GeeksForGeeks_Deletion_in_Circular_Linked_List": true,
-    "GeeksForGeeks_Check_for_Doubly_or_Circular": true
+    "GeeksForGeeks_Check_for_Doubly_or_Circular": true,
+    "GeeksForGeeks_Insert_in_Sorted_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -83,13 +84,14 @@
     "2026-11-22": 4,
     "2026-11-27": 7,
     "2026-11-28": 3,
-    "2026-11-30": 5
+    "2026-11-30": 6
   },
   "todayProblems": [
     "Insertion in a Doubly Linked List",
     "Delete Head of Linked List",
     "Remove Duplicates from Sorted Array",
     "Deletion in Circular Linked List",
-    "Check for Doubly or Circular"
+    "Check for Doubly or Circular",
+    "Insert in Sorted List"
   ]
 }

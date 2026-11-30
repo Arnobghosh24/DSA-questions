@@ -53,3 +53,4 @@
 | 51 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 30 Nov 2026 | 07:29 pm |
 | 52 | [Deletion in Circular Linked List](./GeeksForGeeks/Medium/Deletion%20in%20Circular%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1) | Medium | 30 Nov 2026 | 07:46 pm |
 | 53 | [Check for Doubly or Circular](./GeeksForGeeks/Easy/Check%20for%20Doubly%20or%20Circular) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/is-the-doubly-linked-list-circular/1) | Easy | 30 Nov 2026 | 07:50 pm |
+| 54 | [Insert in Sorted List](./GeeksForGeeks/Easy/Insert%20in%20Sorted%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-in-a-sorted-list/1) | Easy | 30 Nov 2026 | 09:29 pm |
