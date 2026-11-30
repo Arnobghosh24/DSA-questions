@@ -51,3 +51,4 @@
 | 49 | [Insertion in a Doubly Linked List](./GeeksForGeeks/Easy/Insertion%20in%20a%20Doubly%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-a-node-in-doubly-linked-list/1) | Easy | 30 Nov 2026 | 07:13 pm |
 | 50 | [Delete Head of Linked List](./GeeksForGeeks/Easy/Delete%20Head%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-head-of-linked-list/1) | Easy | 30 Nov 2026 | 07:26 pm |
 | 51 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 30 Nov 2026 | 07:29 pm |
+| 52 | [Deletion in Circular Linked List](./GeeksForGeeks/Medium/Deletion%20in%20Circular%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1) | Medium | 30 Nov 2026 | 07:46 pm |
