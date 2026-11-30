@@ -55,3 +55,4 @@
 | 53 | [Check for Doubly or Circular](./GeeksForGeeks/Easy/Check%20for%20Doubly%20or%20Circular) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/is-the-doubly-linked-list-circular/1) | Easy | 30 Nov 2026 | 07:50 pm |
 | 54 | [Insert in Sorted List](./GeeksForGeeks/Easy/Insert%20in%20Sorted%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insert-in-a-sorted-list/1) | Easy | 30 Nov 2026 | 09:29 pm |
 | 55 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 30 Nov 2026 | 09:37 pm |
+| 56 | [Kth from End of Linked List](./GeeksForGeeks/Easy/Kth%20from%20End%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1) | Easy | 30 Nov 2026 | 10:42 pm |
