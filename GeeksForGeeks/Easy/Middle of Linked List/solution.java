@@ -12,24 +12,14 @@ class Node {
 class Solution {
     int getMiddle(Node head) {
         // code here
-        if(head.next==null)
-            return(head.data);
-        int c=1;
-        Node curr=head;
-        while(curr.next!=null){
-            curr=curr.next;
-            c++;
+        if(head==null)
+            return(-1);
+        Node slow=head,fast=head;
+        while(fast!=null &&  fast.next!=null){
+            fast=fast.next.next;
+            slow=slow.next;
         }
-        if(c%2==0)
-            c++;
-        c=(int)Math.ceil(c/2.0);
-        int k=1;
-        curr=head;
-        while(k<c){
-            k++;
-            curr=curr.next;
-        }
-        return(curr.data);
-        //int 
+        return(slow.data);
+        
     }
 }
