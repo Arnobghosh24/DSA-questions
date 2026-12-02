@@ -61,3 +61,4 @@
 | 59 | [Detect Loop in Linked List](./GeeksForGeeks/Medium/Detect%20Loop%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1) | Medium | 02 Dec 2026 | 07:44 pm |
 | 60 | [Remove Cycle in Linked List](./GeeksForGeeks/Medium/Remove%20Cycle%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1) | Medium | 02 Dec 2026 | 11:21 pm |
 | 61 | [Cycle Length in Linked List](./GeeksForGeeks/Medium/Cycle%20Length%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-length-of-loop/1) | Medium | 02 Dec 2026 | 11:28 pm |
+| 62 | [Delete Node Without Linked List Head](./GeeksForGeeks/Medium/Delete%20Node%20Without%20Linked%20List%20Head) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | Medium | 02 Dec 2026 | 11:33 pm |
