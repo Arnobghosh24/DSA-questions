@@ -65,3 +65,4 @@
 | 63 | [Length of Linked List](./GeeksForGeeks/Basic/Length%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1) | Basic | 02 Dec 2026 | 11:58 pm |
 | 64 | [Doubly Linked List from an Array](./GeeksForGeeks/Easy/Doubly%20Linked%20List%20from%20an%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1) | Easy | 03 Dec 2026 | 12:45 am |
 | 65 | [Segregate Evens and Odds in a Linked List](./GeeksForGeeks/Medium/Segregate%20Evens%20and%20Odds%20in%20a%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1) | Medium | 03 Dec 2026 | 01:14 am |
+| 66 | [Pairwise Swap in Linked List](./GeeksForGeeks/Easy/Pairwise%20Swap%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1) | Easy | 03 Dec 2026 | 01:28 am |
