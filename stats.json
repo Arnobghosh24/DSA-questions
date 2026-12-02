@@ -1,12 +1,12 @@
 {
-  "totalSolved": 59,
+  "totalSolved": 60,
   "currentStreak": 3,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 32,
-    "medium": 14,
+    "medium": 15,
     "hard": 3,
     "basic": 10
   },
@@ -69,7 +69,8 @@
     "GeeksForGeeks_Middle_of_Linked_List": true,
     "GeeksForGeeks_Kth_from_End_of_Linked_List": true,
     "GeeksForGeeks_Reverse_Linked_List": true,
-    "GeeksForGeeks_Linked_List_Group_Reverse": true
+    "GeeksForGeeks_Linked_List_Group_Reverse": true,
+    "GeeksForGeeks_Detect_Loop_in_Linked_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -90,9 +91,10 @@
     "2026-11-28": 3,
     "2026-11-30": 8,
     "2026-12-01": 1,
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
   "todayProblems": [
-    "Linked List Group Reverse"
+    "Linked List Group Reverse",
+    "Detect Loop in Linked List"
   ]
 }
