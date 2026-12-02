@@ -59,3 +59,4 @@
 | 57 | [Reverse Linked List](./GeeksForGeeks/Easy/Reverse%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1) | Easy | 01 Dec 2026 | 01:20 am |
 | 58 | [Linked List Group Reverse](./GeeksForGeeks/Hard/Linked%20List%20Group%20Reverse) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1) | Hard | 02 Dec 2026 | 01:11 am |
 | 59 | [Detect Loop in Linked List](./GeeksForGeeks/Medium/Detect%20Loop%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1) | Medium | 02 Dec 2026 | 07:44 pm |
+| 60 | [Remove Cycle in Linked List](./GeeksForGeeks/Medium/Remove%20Cycle%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1) | Medium | 02 Dec 2026 | 11:21 pm |
