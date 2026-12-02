@@ -63,3 +63,4 @@
 | 61 | [Cycle Length in Linked List](./GeeksForGeeks/Medium/Cycle%20Length%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-length-of-loop/1) | Medium | 02 Dec 2026 | 11:28 pm |
 | 62 | [Delete Node Without Linked List Head](./GeeksForGeeks/Medium/Delete%20Node%20Without%20Linked%20List%20Head) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-without-head-pointer/1) | Medium | 02 Dec 2026 | 11:33 pm |
 | 63 | [Length of Linked List](./GeeksForGeeks/Basic/Length%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1) | Basic | 02 Dec 2026 | 11:58 pm |
+| 64 | [Doubly Linked List from an Array](./GeeksForGeeks/Easy/Doubly%20Linked%20List%20from%20an%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1) | Easy | 03 Dec 2026 | 12:45 am |
