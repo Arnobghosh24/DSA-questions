@@ -68,3 +68,4 @@
 | 66 | [Pairwise Swap in Linked List](./GeeksForGeeks/Easy/Pairwise%20Swap%20in%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1) | Easy | 03 Dec 2026 | 01:28 am |
 | 67 | [Clone List with Next and Random](./GeeksForGeeks/Hard/Clone%20List%20with%20Next%20and%20Random) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1) | Hard | 04 Dec 2026 | 06:16 pm |
 | 68 | [LRU Cache](./GeeksForGeeks/Hard/LRU%20Cache) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/lru-cache/1) | Hard | 04 Dec 2026 | 07:57 pm |
+| 69 | [Intersection in Y Shaped Lists](./GeeksForGeeks/Medium/Intersection%20in%20Y%20Shaped%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | Medium | 04 Dec 2026 | 10:02 pm |
