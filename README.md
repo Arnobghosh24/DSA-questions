@@ -70,3 +70,4 @@
 | 68 | [LRU Cache](./GeeksForGeeks/Hard/LRU%20Cache) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/lru-cache/1) | Hard | 04 Dec 2026 | 07:57 pm |
 | 69 | [Intersection in Y Shaped Lists](./GeeksForGeeks/Medium/Intersection%20in%20Y%20Shaped%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | Medium | 04 Dec 2026 | 10:02 pm |
 | 70 | [Merge Two Sorted Linked Lists](./GeeksForGeeks/Medium/Merge%20Two%20Sorted%20Linked%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | 04 Dec 2026 | 10:21 pm |
+| 71 | [Palindrome Linked List](./GeeksForGeeks/Medium/Palindrome%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1) | Medium | 04 Dec 2026 | 10:51 pm |

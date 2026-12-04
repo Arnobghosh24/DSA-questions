@@ -1,12 +1,12 @@
 {
-  "totalSolved": 71,
+  "totalSolved": 72,
   "currentStreak": 5,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 34,
-    "medium": 21,
+    "medium": 22,
     "hard": 5,
     "basic": 11
   },
@@ -81,7 +81,8 @@
     "GeeksForGeeks_Clone_List_with_Next_and_Random": true,
     "GeeksForGeeks_LRU_Cache": true,
     "GeeksForGeeks_Intersection_in_Y_Shaped_Lists": true,
-    "GeeksForGeeks_Merge_Two_Sorted_Linked_Lists": true
+    "GeeksForGeeks_Merge_Two_Sorted_Linked_Lists": true,
+    "GeeksForGeeks_Palindrome_Linked_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -104,12 +105,13 @@
     "2026-12-01": 1,
     "2026-12-02": 6,
     "2026-12-03": 3,
-    "2026-12-04": 4
+    "2026-12-04": 5
   },
   "todayProblems": [
     "Clone List with Next and Random",
     "LRU Cache",
     "Intersection in Y Shaped Lists",
-    "Merge Two Sorted Linked Lists"
+    "Merge Two Sorted Linked Lists",
+    "Palindrome Linked List"
   ]
 }
