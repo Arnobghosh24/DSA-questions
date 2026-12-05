@@ -1,14 +1,14 @@
 {
-  "totalSolved": 72,
-  "currentStreak": 5,
+  "totalSolved": 73,
+  "currentStreak": 1,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-04",
-  "todayCount": 5,
+  "lastSyncDate": "2026-12-06",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 34,
     "medium": 22,
     "hard": 5,
-    "basic": 11
+    "basic": 12
   },
   "syncedProblems": {
     "LeetCode_Binary_Subarrays_With_Sum": true,
@@ -82,7 +82,8 @@
     "GeeksForGeeks_LRU_Cache": true,
     "GeeksForGeeks_Intersection_in_Y_Shaped_Lists": true,
     "GeeksForGeeks_Merge_Two_Sorted_Linked_Lists": true,
-    "GeeksForGeeks_Palindrome_Linked_List": true
+    "GeeksForGeeks_Palindrome_Linked_List": true,
+    "GeeksForGeeks_Stack_using_Linked_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -105,13 +106,10 @@
     "2026-12-01": 1,
     "2026-12-02": 6,
     "2026-12-03": 3,
-    "2026-12-04": 5
+    "2026-12-04": 5,
+    "2026-12-06": 1
   },
   "todayProblems": [
-    "Clone List with Next and Random",
-    "LRU Cache",
-    "Intersection in Y Shaped Lists",
-    "Merge Two Sorted Linked Lists",
-    "Palindrome Linked List"
+    "Stack using Linked List"
   ]
 }

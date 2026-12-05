@@ -71,3 +71,4 @@
 | 69 | [Intersection in Y Shaped Lists](./GeeksForGeeks/Medium/Intersection%20in%20Y%20Shaped%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1) | Medium | 04 Dec 2026 | 10:02 pm |
 | 70 | [Merge Two Sorted Linked Lists](./GeeksForGeeks/Medium/Merge%20Two%20Sorted%20Linked%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | 04 Dec 2026 | 10:21 pm |
 | 71 | [Palindrome Linked List](./GeeksForGeeks/Medium/Palindrome%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1) | Medium | 04 Dec 2026 | 10:51 pm |
+| 72 | [Stack using Linked List](./GeeksForGeeks/Basic/Stack%20using%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1) | Basic | 06 Dec 2026 | 12:22 am |
