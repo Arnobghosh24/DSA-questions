@@ -74,3 +74,4 @@
 | 72 | [Stack using Linked List](./GeeksForGeeks/Basic/Stack%20using%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1) | Basic | 06 Dec 2026 | 12:22 am |
 | 73 | [Parenthesis Checker](./GeeksForGeeks/Easy/Parenthesis%20Checker) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1) | Easy | 06 Dec 2026 | 12:42 am |
 | 74 | [Implement Stack using Array](./GeeksForGeeks/Basic/Implement%20Stack%20using%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-stack-using-array/1) | Basic | 06 Dec 2026 | 12:59 am |
+| 75 | [Two Stacks in Array](./GeeksForGeeks/Medium/Two%20Stacks%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-two-stacks-in-an-array/1) | Medium | 06 Dec 2026 | 01:28 am |
