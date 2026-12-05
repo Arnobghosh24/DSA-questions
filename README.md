@@ -72,3 +72,4 @@
 | 70 | [Merge Two Sorted Linked Lists](./GeeksForGeeks/Medium/Merge%20Two%20Sorted%20Linked%20Lists) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1) | Medium | 04 Dec 2026 | 10:21 pm |
 | 71 | [Palindrome Linked List](./GeeksForGeeks/Medium/Palindrome%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1) | Medium | 04 Dec 2026 | 10:51 pm |
 | 72 | [Stack using Linked List](./GeeksForGeeks/Basic/Stack%20using%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1) | Basic | 06 Dec 2026 | 12:22 am |
+| 73 | [Parenthesis Checker](./GeeksForGeeks/Easy/Parenthesis%20Checker) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1) | Easy | 06 Dec 2026 | 12:42 am |
