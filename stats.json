@@ -1,12 +1,12 @@
 {
-  "totalSolved": 78,
+  "totalSolved": 79,
   "currentStreak": 2,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 35,
-    "medium": 24,
+    "medium": 25,
     "hard": 6,
     "basic": 13
   },
@@ -88,7 +88,8 @@
     "GeeksForGeeks_Implement_Stack_using_Array": true,
     "GeeksForGeeks_Two_Stacks_in_Array": true,
     "GeeksForGeeks_K_Stacks_in_Array": true,
-    "GeeksForGeeks_Stock_Span_Problem": true
+    "GeeksForGeeks_Stock_Span_Problem": true,
+    "GeeksForGeeks_Previous_Greater_Element": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -113,9 +114,10 @@
     "2026-12-03": 3,
     "2026-12-04": 5,
     "2026-12-06": 5,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "todayProblems": [
-    "Stock Span Problem"
+    "Stock Span Problem",
+    "Previous Greater Element"
   ]
 }

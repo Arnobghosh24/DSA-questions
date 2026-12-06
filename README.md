@@ -77,3 +77,4 @@
 | 75 | [Two Stacks in Array](./GeeksForGeeks/Medium/Two%20Stacks%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-two-stacks-in-an-array/1) | Medium | 06 Dec 2026 | 01:28 am |
 | 76 | [K Stacks in Array](./GeeksForGeeks/Hard/K%20Stacks%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-k-stacks-in-an-array/1) | Hard | 06 Dec 2026 | 08:00 pm |
 | 77 | [Stock Span Problem](./GeeksForGeeks/Medium/Stock%20Span%20Problem) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1) | Medium | 07 Dec 2026 | 12:32 am |
+| 78 | [Previous Greater Element](./GeeksForGeeks/Medium/Previous%20Greater%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/previous-greater-element/1) | Medium | 07 Dec 2026 | 12:56 am |
