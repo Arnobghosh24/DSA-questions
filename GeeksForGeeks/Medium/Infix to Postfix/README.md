@@ -1,0 +1,19 @@
+# Infix to Postfix
+
+## Difficulty: Medium
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1)
+
+## Solved On
+07 Dec 2026 at 01:05 pm
+
+<h2><a href="https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1">Infix to Postfix</a></h2><h3>Difficulty Level: Medium</h3><hr><p><span style="font-size: 14pt;">Given a string <strong>s</strong> representing an infix expression<strong>, </strong>c</span><span style="font-size: 14pt;">onvert it to a postfix expression.</span></p><ul><li><span style="font-size: 14pt;"><strong>Infix expression:</strong> The expression of the form a <strong>op</strong> b. When an operator is in between every pair of operands.</span></li><li><span style="font-size: 14pt;"><strong>Postfix expression:</strong> The expression of the form a b <strong>op</strong>. When an operator is followed for every pair of operands.</span></li></ul><p><span style="font-size: 14pt;"><strong>Note:</strong>&nbsp;</span><span style="font-size: 18.6667px;">The precedence order is as follows: (^) has the highest precedence and is evaluated from right to left, (* and /) come next with left to right associativity, and (+ and -) have the lowest precedence with left to right associativity.</span></p><p><span style="font-size: 14pt;"><strong>Examples :</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input:</strong> s = "a*(b+c)/d"
+<strong>Output:</strong> abc+*d/
+<strong>Explanation:</strong> The expression is a*(b+c)/d. First, inside the brackets, b+c becomes bc+. Now the expression looks like a*(bc+)/d. Next, multiply a with (bc+), so it becomes abc+* . Finally, divide this result by d, so it becomes abc+*d/.
+</span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> s = "a+b*c+d"
+<strong>Output:</strong> abc*+d+
+<strong>Explanation:</strong> The expression a+b*c+d is converted by first doing b*c -&gt; bc*, then adding a -&gt; abc*+, and finally adding d -&gt; abc*+d+.<br></span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> s = "a^b^c"
+<strong>Output:</strong> abc^^<br><strong>Explanation:</strong> The operator ^ is evaluated from right to left, so b^c becomes bc^ first. Then a is combined with it to give abc^^.</span></pre>

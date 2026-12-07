@@ -81,3 +81,4 @@
 | 79 | [Next Greater Element](./GeeksForGeeks/Medium/Next%20Greater%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1) | Medium | 07 Dec 2026 | 01:09 am |
 | 80 | [Histogram Max Rectangular Area](./GeeksForGeeks/Hard/Histogram%20Max%20Rectangular%20Area) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1) | Hard | 07 Dec 2026 | 02:24 am |
 | 81 | [Max Rectangle](./GeeksForGeeks/Hard/Max%20Rectangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-rectangle/1) | Hard | 07 Dec 2026 | 02:48 am |
+| 82 | [Infix to Postfix](./GeeksForGeeks/Medium/Infix%20to%20Postfix) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1) | Medium | 07 Dec 2026 | 01:05 pm |
