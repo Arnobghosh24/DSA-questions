@@ -83,3 +83,4 @@
 | 81 | [Max Rectangle](./GeeksForGeeks/Hard/Max%20Rectangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-rectangle/1) | Hard | 07 Dec 2026 | 02:48 am |
 | 82 | [Infix to Postfix](./GeeksForGeeks/Medium/Infix%20to%20Postfix) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1) | Medium | 07 Dec 2026 | 01:05 pm |
 | 83 | [Middle of Stack](./GeeksForGeeks/Easy/Middle%20of%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/middle-of-stack/1) | Easy | 08 Dec 2026 | 01:21 am |
+| 84 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 08 Dec 2026 | 01:24 am |
