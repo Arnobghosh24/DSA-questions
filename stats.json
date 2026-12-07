@@ -1,11 +1,11 @@
 {
-  "totalSolved": 83,
-  "currentStreak": 2,
+  "totalSolved": 84,
+  "currentStreak": 3,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-07",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-08",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 35,
+    "easy": 36,
     "medium": 27,
     "hard": 8,
     "basic": 13
@@ -93,7 +93,8 @@
     "GeeksForGeeks_Next_Greater_Element": true,
     "GeeksForGeeks_Histogram_Max_Rectangular_Area": true,
     "GeeksForGeeks_Max_Rectangle": true,
-    "GeeksForGeeks_Infix_to_Postfix": true
+    "GeeksForGeeks_Infix_to_Postfix": true,
+    "GeeksForGeeks_Middle_of_Stack": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -118,14 +119,10 @@
     "2026-12-03": 3,
     "2026-12-04": 5,
     "2026-12-06": 5,
-    "2026-12-07": 6
+    "2026-12-07": 6,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "Stock Span Problem",
-    "Previous Greater Element",
-    "Next Greater Element",
-    "Histogram Max Rectangular Area",
-    "Max Rectangle",
-    "Infix to Postfix"
+    "Middle of Stack"
   ]
 }
