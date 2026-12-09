@@ -85,3 +85,4 @@
 | 83 | [Middle of Stack](./GeeksForGeeks/Easy/Middle%20of%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/middle-of-stack/1) | Easy | 08 Dec 2026 | 01:21 am |
 | 84 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 08 Dec 2026 | 01:24 am |
 | 85 | [Reverse Array Using Stack](./GeeksForGeeks/Basic/Reverse%20Array%20Using%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-array-using-stack--143151/1) | Basic | 08 Dec 2026 | 01:26 am |
+| 86 | [Delete Mid of Stack](./GeeksForGeeks/Easy/Delete%20Mid%20of%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-middle-element-of-a-stack/1) | Easy | 09 Dec 2026 | 08:59 am |
