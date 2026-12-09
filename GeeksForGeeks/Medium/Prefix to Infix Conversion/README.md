@@ -1,0 +1,19 @@
+# Prefix to Infix Conversion
+
+## Difficulty: Medium
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1)
+
+## Solved On
+09 Dec 2026 at 10:28 am
+
+<h2><a href="https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1">Prefix to Infix Conversion</a></h2><h3>Difficulty Level: Medium</h3><hr><p class="PDq2pG_selectionAnchorContainer" data-start="72" data-end="337"><span style="font-size: 14pt;">Given a string <strong>s</strong> representing a valid mathematical expression in prefix notation. The string consists of uppercase and lowercase English letters as operands, and the operators <strong>+</strong>, <strong>-</strong>, <strong>*</strong>, <strong>/</strong>, <strong>%</strong>, and <strong>^</strong>.</span></p><p class="PDq2pG_selectionAnchorContainer" data-start="72" data-end="337"><span style="font-size: 14pt;">Convert the given prefix<strong> </strong>expression into its equivalent fully parenthesized infix expression and return the resulting string.</span></p><p dir="ltr"><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre dir="ltr"><span style="font-size: 14pt;"><strong>Input: </strong>s = "+A*BC"<strong><br>Output: </strong>(A+(B*C))<strong><br>Explanation: </strong>The prefix expression starts with '+', so the final operation is addition.
+The left operand is 'A', and the right subexpression '*BC' converts to '(B*C)'.
+Combining them with '+' gives the fully parenthesized infix expression: (A+(B*C))</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>s = "*-A/BC-/AKL"
+<strong>Output: </strong>((A-(B/C))*((A/K)-L))
+<strong>Explanation: </strong>The prefix expression starts with '*', so the final operation is multiplication.<br>The left subexpression '-A/BC' converts to '(A-(B/C))', and the right subexpression '-/AKL' converts to '((A/K)-L)'.
+Combining these two subexpressions with '*' gives the fully parenthesized infix expression: ((A-(B/C))*((A/K)-L))
+</span></pre>
