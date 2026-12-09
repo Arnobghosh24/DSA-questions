@@ -91,3 +91,4 @@
 | 89 | [Prefix to Infix Conversion](./GeeksForGeeks/Medium/Prefix%20to%20Infix%20Conversion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1) | Medium | 09 Dec 2026 | 10:28 am |
 | 90 | [Postfix Evaluation](./GeeksForGeeks/Medium/Postfix%20Evaluation) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/evaluation-of-postfix-expression1735/1) | Medium | 09 Dec 2026 | 10:31 am |
 | 91 | [Postfix to Infix Conversion](./GeeksForGeeks/Medium/Postfix%20to%20Infix%20Conversion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1) | Medium | 09 Dec 2026 | 10:40 am |
+| 92 | [Min Add to Make Parentheses Valid](./GeeksForGeeks/Medium/Min%20Add%20to%20Make%20Parentheses%20Valid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/min-add-to-make-parentheses-valid/1) | Medium | 09 Dec 2026 | 10:56 am |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 92,
+  "totalSolved": 93,
   "currentStreak": 4,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-09",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 38,
-    "medium": 32,
+    "medium": 33,
     "hard": 8,
     "basic": 14
   },
@@ -102,7 +102,8 @@
     "GeeksForGeeks_Infix_To_Prefix": true,
     "GeeksForGeeks_Prefix_to_Infix_Conversion": true,
     "GeeksForGeeks_Postfix_Evaluation": true,
-    "GeeksForGeeks_Postfix_to_Infix_Conversion": true
+    "GeeksForGeeks_Postfix_to_Infix_Conversion": true,
+    "GeeksForGeeks_Min_Add_to_Make_Parentheses_Valid": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -129,7 +130,7 @@
     "2026-12-06": 5,
     "2026-12-07": 6,
     "2026-12-08": 3,
-    "2026-12-09": 6
+    "2026-12-09": 7
   },
   "todayProblems": [
     "Delete Mid of Stack",
@@ -137,6 +138,7 @@
     "Infix To Prefix",
     "Prefix to Infix Conversion",
     "Postfix Evaluation",
-    "Postfix to Infix Conversion"
+    "Postfix to Infix Conversion",
+    "Min Add to Make Parentheses Valid"
   ]
 }
