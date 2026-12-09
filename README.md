@@ -90,3 +90,4 @@
 | 88 | [Infix To Prefix](./GeeksForGeeks/Medium/Infix%20To%20Prefix) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1) | Medium | 09 Dec 2026 | 09:55 am |
 | 89 | [Prefix to Infix Conversion](./GeeksForGeeks/Medium/Prefix%20to%20Infix%20Conversion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1) | Medium | 09 Dec 2026 | 10:28 am |
 | 90 | [Postfix Evaluation](./GeeksForGeeks/Medium/Postfix%20Evaluation) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/evaluation-of-postfix-expression1735/1) | Medium | 09 Dec 2026 | 10:31 am |
+| 91 | [Postfix to Infix Conversion](./GeeksForGeeks/Medium/Postfix%20to%20Infix%20Conversion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1) | Medium | 09 Dec 2026 | 10:40 am |
