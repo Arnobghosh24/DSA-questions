@@ -89,3 +89,4 @@
 | 87 | [Remove Consecutive Two Same](./GeeksForGeeks/Medium/Remove%20Consecutive%20Two%20Same) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/geeks-and-the-string--170645/1) | Medium | 09 Dec 2026 | 09:10 am |
 | 88 | [Infix To Prefix](./GeeksForGeeks/Medium/Infix%20To%20Prefix) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1) | Medium | 09 Dec 2026 | 09:55 am |
 | 89 | [Prefix to Infix Conversion](./GeeksForGeeks/Medium/Prefix%20to%20Infix%20Conversion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1) | Medium | 09 Dec 2026 | 10:28 am |
+| 90 | [Postfix Evaluation](./GeeksForGeeks/Medium/Postfix%20Evaluation) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/evaluation-of-postfix-expression1735/1) | Medium | 09 Dec 2026 | 10:31 am |
