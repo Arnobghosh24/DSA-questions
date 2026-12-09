@@ -86,3 +86,4 @@
 | 84 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 08 Dec 2026 | 01:24 am |
 | 85 | [Reverse Array Using Stack](./GeeksForGeeks/Basic/Reverse%20Array%20Using%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-array-using-stack--143151/1) | Basic | 08 Dec 2026 | 01:26 am |
 | 86 | [Delete Mid of Stack](./GeeksForGeeks/Easy/Delete%20Mid%20of%20Stack) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/delete-middle-element-of-a-stack/1) | Easy | 09 Dec 2026 | 08:59 am |
+| 87 | [Remove Consecutive Two Same](./GeeksForGeeks/Medium/Remove%20Consecutive%20Two%20Same) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/geeks-and-the-string--170645/1) | Medium | 09 Dec 2026 | 09:10 am |
