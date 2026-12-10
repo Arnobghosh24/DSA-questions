@@ -1,14 +1,14 @@
 {
-  "totalSolved": 94,
-  "currentStreak": 4,
+  "totalSolved": 95,
+  "currentStreak": 5,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-09",
-  "todayCount": 8,
+  "lastSyncDate": "2026-12-10",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 38,
     "medium": 33,
     "hard": 8,
-    "basic": 15
+    "basic": 16
   },
   "syncedProblems": {
     "LeetCode_Binary_Subarrays_With_Sum": true,
@@ -104,7 +104,8 @@
     "GeeksForGeeks_Postfix_Evaluation": true,
     "GeeksForGeeks_Postfix_to_Infix_Conversion": true,
     "GeeksForGeeks_Min_Add_to_Make_Parentheses_Valid": true,
-    "GeeksForGeeks_Queue_Using_Array": true
+    "GeeksForGeeks_Queue_Using_Array": true,
+    "GeeksForGeeks_Queue_using_Linked_List": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -131,16 +132,10 @@
     "2026-12-06": 5,
     "2026-12-07": 6,
     "2026-12-08": 3,
-    "2026-12-09": 8
+    "2026-12-09": 8,
+    "2026-12-10": 1
   },
   "todayProblems": [
-    "Delete Mid of Stack",
-    "Remove Consecutive Two Same",
-    "Infix To Prefix",
-    "Prefix to Infix Conversion",
-    "Postfix Evaluation",
-    "Postfix to Infix Conversion",
-    "Min Add to Make Parentheses Valid",
-    "Queue Using Array"
+    "Queue using Linked List"
   ]
 }
