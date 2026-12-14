@@ -94,3 +94,4 @@
 | 92 | [Min Add to Make Parentheses Valid](./GeeksForGeeks/Medium/Min%20Add%20to%20Make%20Parentheses%20Valid) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/min-add-to-make-parentheses-valid/1) | Medium | 09 Dec 2026 | 10:56 am |
 | 93 | [Queue Using Array](./GeeksForGeeks/Basic/Queue%20Using%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-queue-using-array/1) | Basic | 09 Dec 2026 | 12:58 pm |
 | 94 | [Queue using Linked List](./GeeksForGeeks/Basic/Queue%20using%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1) | Basic | 10 Dec 2026 | 05:14 pm |
+| 95 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1) | Basic | 14 Dec 2026 | 08:02 pm |
