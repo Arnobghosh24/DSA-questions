@@ -97,3 +97,4 @@
 | 95 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1) | Basic | 14 Dec 2026 | 08:02 pm |
 | 96 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1) | Basic | 15 Dec 2026 | 04:19 pm |
 | 97 | [Linked List End Insertion](./GeeksForGeeks/Basic/Linked%20List%20End%20Insertion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1) | Basic | 16 Dec 2026 | 10:54 pm |
+| 98 | [Print n to 1 Without Loop](./GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1) | Basic | 16 Dec 2026 | 10:57 pm |

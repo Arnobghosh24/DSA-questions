@@ -1,14 +1,14 @@
 {
-  "totalSolved": 98,
+  "totalSolved": 99,
   "currentStreak": 3,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 38,
     "medium": 33,
     "hard": 8,
-    "basic": 19
+    "basic": 20
   },
   "syncedProblems": {
     "LeetCode_Binary_Subarrays_With_Sum": true,
@@ -108,7 +108,8 @@
     "GeeksForGeeks_Queue_using_Linked_List": true,
     "GeeksForGeeks_Array_End_Insert": true,
     "GeeksForGeeks_Array_Insert_at_Index": true,
-    "GeeksForGeeks_Linked_List_End_Insertion": true
+    "GeeksForGeeks_Linked_List_End_Insertion": true,
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -139,9 +140,10 @@
     "2026-12-10": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "todayProblems": [
-    "Linked List End Insertion"
+    "Linked List End Insertion",
+    "Print n to 1 Without Loop"
   ]
 }
