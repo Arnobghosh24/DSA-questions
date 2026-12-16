@@ -96,3 +96,4 @@
 | 94 | [Queue using Linked List](./GeeksForGeeks/Basic/Queue%20using%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1) | Basic | 10 Dec 2026 | 05:14 pm |
 | 95 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1) | Basic | 14 Dec 2026 | 08:02 pm |
 | 96 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1) | Basic | 15 Dec 2026 | 04:19 pm |
+| 97 | [Linked List End Insertion](./GeeksForGeeks/Basic/Linked%20List%20End%20Insertion) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1) | Basic | 16 Dec 2026 | 10:54 pm |
