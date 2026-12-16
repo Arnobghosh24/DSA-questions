@@ -1,11 +1,11 @@
 {
-  "totalSolved": 99,
-  "currentStreak": 3,
+  "totalSolved": 100,
+  "currentStreak": 4,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 38,
+    "easy": 39,
     "medium": 33,
     "hard": 8,
     "basic": 20
@@ -109,7 +109,8 @@
     "GeeksForGeeks_Array_End_Insert": true,
     "GeeksForGeeks_Array_Insert_at_Index": true,
     "GeeksForGeeks_Linked_List_End_Insertion": true,
-    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
+    "GeeksForGeeks_Array_Leaders": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -140,10 +141,10 @@
     "2026-12-10": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Linked List End Insertion",
-    "Print n to 1 Without Loop"
+    "Array Leaders"
   ]
 }
