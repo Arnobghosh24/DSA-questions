@@ -1,0 +1,13 @@
+# 1-D prefix sum
+
+## Difficulty: Easy
+
+## Platform: GeeksForGeeks
+
+## Problem Link
+[View Problem](https://www.geeksforgeeks.org/problems/1-d-prefix-sum/1)
+
+## Solved On
+20 Dec 2026 at 07:39 pm
+
+<h2><a href="https://www.geeksforgeeks.org/problems/1-d-prefix-sum/1">1-D prefix sum</a></h2><h3>Difficulty Level: Easy</h3><hr><p><span style="font-size: 18.6667px;">Given an array <strong>arr[]</strong>, the goal is to compute its <strong>prefix sum</strong> array. The prefix sum array, <strong>prefixSum[]</strong>, should be of the same length as <strong>arr[]</strong>, where each element <strong>prefixSum[i]</strong> represents the <strong>sum</strong> of all elements from the start of the array up to index i,<strong> i.e.</strong>, prefixSum[i] = arr[0] + arr[1] + .... + arr[i].</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input:</strong> arr[] = [10, 20, 10, 5, 15]<br></span><span style="font-size: 14pt;"><strong>Output:</strong> [10, 30, 40, 45, 60]<br><strong>Explanation:</strong> For each index i, add all the elements from 0 to i:<br></span><span style="font-size: 14pt;">prefixSum[0] = 10,&nbsp;</span><br><span style="font-size: 14pt;">prefixSum[1] = 10 + 20 = 30,&nbsp;</span><br><span style="font-size: 14pt;">prefixSum[2] = 10 + 20 + 10 = 40 and so on.</span></pre><pre><span style="font-size: 14pt;"><span style="font-size: 14pt;"><strong>Input:</strong> arr[] = [30, 10, 10, 5, 50]<br></span><span style="font-size: 14pt;"><strong>Output:</strong> [30, 40, 50, 55, 105]<br><strong>Explanation:</strong> For each index i, add all the elements from 0 to i:<br></span><span style="font-size: 14pt;">prefixSum[0] = 30, </span><br style="font-family: monospace; font-size: medium; white-space: pre;"><span style="font-size: 14pt;">prefixSum[1] = 30 + 10 = 40, </span><br style="font-family: monospace; font-size: medium; white-space: pre;"><span style="font-size: 14pt;">prefixSum[2] = 30 + 10 + 10 = 50 and so on.</span></span></pre>
