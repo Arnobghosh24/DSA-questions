@@ -104,3 +104,4 @@
 | 102 | [Validate Stack Operations](./GeeksForGeeks/Medium/Validate%20Stack%20Operations) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/stack-permutations/1) | Medium | 30 Dec 2026 | 12:23 am |
 | 103 | [Binary Search](./LeetCode/Easy/Binary%20Search) | [LeetCode](https://leetcode.com/problems/binary-search/) | Easy | 30 Dec 2026 | 12:45 am |
 | 104 | [Find First and Last Position of Element in Sorted Array](./LeetCode/Medium/Find%20First%20and%20Last%20Position%20of%20Element%20in%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | 30 Dec 2026 | 01:06 am |
+| 105 | [Inorder Traversal](./GeeksForGeeks/Basic/Inorder%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/inorder-traversal/1) | Basic | 01 Jan 2027 | 08:02 pm |
