@@ -1,14 +1,14 @@
 {
-  "totalSolved": 107,
+  "totalSolved": 108,
   "currentStreak": 1,
   "maxStreak": 5,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 41,
     "medium": 35,
     "hard": 8,
-    "basic": 23
+    "basic": 24
   },
   "syncedProblems": {
     "LeetCode_Binary_Subarrays_With_Sum": true,
@@ -117,7 +117,8 @@
     "LeetCode_Binary_Search": true,
     "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true,
     "GeeksForGeeks_Inorder_Traversal": true,
-    "GeeksForGeeks_Preorder_Traversal": true
+    "GeeksForGeeks_Preorder_Traversal": true,
+    "GeeksForGeeks_Postorder_Traversal": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -152,10 +153,11 @@
     "2026-12-17": 2,
     "2026-12-20": 1,
     "2026-12-30": 3,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "Inorder Traversal",
-    "Preorder Traversal"
+    "Preorder Traversal",
+    "Postorder Traversal"
   ]
 }
