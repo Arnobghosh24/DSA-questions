@@ -107,3 +107,4 @@
 | 105 | [Inorder Traversal](./GeeksForGeeks/Basic/Inorder%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/inorder-traversal/1) | Basic | 01 Jan 2027 | 08:02 pm |
 | 106 | [Preorder Traversal](./GeeksForGeeks/Basic/Preorder%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/preorder-traversal/1) | Basic | 01 Jan 2027 | 08:15 pm |
 | 107 | [Postorder Traversal](./GeeksForGeeks/Basic/Postorder%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/postorder-traversal/1) | Basic | 01 Jan 2027 | 08:18 pm |
+| 108 | [Height of Binary Tree](./GeeksForGeeks/Easy/Height%20of%20Binary%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/height-of-binary-tree/1) | Easy | 02 Jan 2027 | 06:48 pm |
