@@ -1,12 +1,12 @@
 {
-  "totalSolved": 109,
+  "totalSolved": 110,
   "currentStreak": 2,
   "maxStreak": 5,
   "lastSyncDate": "2027-01-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 42,
-    "medium": 35,
+    "medium": 36,
     "hard": 8,
     "basic": 24
   },
@@ -119,7 +119,8 @@
     "GeeksForGeeks_Inorder_Traversal": true,
     "GeeksForGeeks_Preorder_Traversal": true,
     "GeeksForGeeks_Postorder_Traversal": true,
-    "GeeksForGeeks_Height_of_Binary_Tree": true
+    "GeeksForGeeks_Height_of_Binary_Tree": true,
+    "GeeksForGeeks_Nodes_at_K_Distance_from_Root": true
   },
   "activityHistory": {
     "2026-08-01": 4,
@@ -155,9 +156,10 @@
     "2026-12-20": 1,
     "2026-12-30": 3,
     "2027-01-01": 3,
-    "2027-01-02": 1
+    "2027-01-02": 2
   },
   "todayProblems": [
-    "Height of Binary Tree"
+    "Height of Binary Tree",
+    "Nodes at K Distance from Root"
   ]
 }
